@@ -1,5 +1,5 @@
 MAZE OF GALIOUS REMAKE v0.63
-Santi Ontañón Villar
+Santi Ontaï¿½ï¿½n Villar
 
 
 KEYS:
@@ -37,7 +37,7 @@ Thanks to (chronological order of collaboration):
 - WISAM AL-RAWI from IRAQ, for beta testing and for the original SFX.
 - MAX ATTAR FEINGOLD from US, for beta testing and for his help in fixing compatibility
   problems with Windows XP.
-- SERGI GARCÍA BESORA from CATALONIA (SPAIN), for beta testing.
+- SERGI GARCï¿½A BESORA from CATALONIA (SPAIN), for beta testing.
 - JORRITH SCHAAP from NETHERLAND, for his excellent music files.
 - BART ROYMANS from NETHERLAND, for his excellent music files.
 - ZITA MIRANDA MARTINEZ from SPAIN, for beta testing.
@@ -50,3 +50,9 @@ Thanks to (chronological order of collaboration):
 - CHRISTOPHE HUET from FRANCE, for his effort on his own and great MoG remake!!!
 - RANDY WINTJES from NETHERLAND, for the original MIDI files from where the alternate sound
   set was built.
+
+  PlayStation Vita Port
+  - Game targets 25fps
+  - Game takes about 17seconds to load.
+  - There are likely more optimizations that can be made
+  - Thanks to rocroverss for the assets!
